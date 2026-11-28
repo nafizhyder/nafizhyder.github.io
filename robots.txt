@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hydernafiz.github.io/sitemap.xml
+Sitemap: https://nafizhyder.github.io/sitemap.xml
